@@ -4,6 +4,12 @@ ScholarPath is a scholarship research and application-planning web app. It helps
 
 The repository currently contains **no bundled scholarship programs**. That is intentional: the YAML catalog must only contain programs whose official source and current cycle have been checked. As a result, a fresh checkout returns empty match and scholarship-plan results until verified entries are added.
 
+## Live Deployment
+
+- **Frontend (Vercel):** [https://scholar-path-eta.vercel.app/](https://scholar-path-eta.vercel.app/)
+- **Backend API (Railway):** [https://scholarpath-production-6feb4a53.up.railway.app/](https://scholarpath-production-6feb4a53.up.railway.app/)
+- **API Docs (Swagger UI):** [https://scholarpath-production-6feb4a53.up.railway.app/docs](https://scholarpath-production-6feb4a53.up.railway.app/docs)
+
 ## Features in the code
 
 - Profile editing and persistence, account registration/login, profile export, and account deletion.
