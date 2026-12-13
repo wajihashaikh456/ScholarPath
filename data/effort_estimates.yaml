@@ -1,0 +1,11 @@
+LANGUAGE_MIN:
+  base_weeks: 8
+  per_band_weeks: 4
+WORK_EXPERIENCE:
+  weeks_per_year: 52
+PUBLICATION:
+  base_weeks: 26
+RECOMMENDATION_LETTER:
+  weeks: 3
+TRANSCRIPT:
+  weeks: 3
