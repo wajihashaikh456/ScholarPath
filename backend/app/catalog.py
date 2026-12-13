@@ -5,7 +5,7 @@ import yaml
 from .engine.models import Scholarship
 from .config import local_today
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = next((p for p in Path(__file__).resolve().parents if (p / "data" / "seed_sources.yaml").exists()), Path(__file__).resolve().parents[2])
 
 
 def load_catalog() -> list[Scholarship]:

@@ -5,7 +5,7 @@ from zoneinfo import ZoneInfo
 
 from dotenv import load_dotenv
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = next((p for p in Path(__file__).resolve().parents if (p / "data" / "seed_sources.yaml").exists()), Path(__file__).resolve().parents[2])
 load_dotenv(ROOT / ".env", override=False)
 
 
