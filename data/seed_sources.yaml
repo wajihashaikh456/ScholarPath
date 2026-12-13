@@ -1,4 +1,77 @@
-﻿- id: hec-aisb-bangladesh-2026
+- id: global-stem-ug-2026
+  name: Global STEM Undergraduate Merit Scholarship
+  owner: Sample STEM Foundation
+  source_url: https://example.org/scholarships/global-stem-2026
+  status: ACTIVE
+  trust_level: OFFICIAL
+  fee_warning: false
+  trust_notes: []
+  deadline: '2027-03-31'
+  cycle: 2026-2027
+  verified_at: '2026-12-13'
+  cycle_reviewed_at: '2026-12-13'
+  essay_word_limit: 500
+  required_documents:
+  - name: Official Academic Transcript
+    source_quote: Applicants must submit an official academic transcript showing current
+      CGPA.
+    source_url: https://example.org/scholarships/global-stem-2026
+    confidence: 1.0
+    needs_review: false
+  - name: Statement of Purpose
+    source_quote: Submit a personal statement of up to 500 words outlining academic
+      goals.
+    source_url: https://example.org/scholarships/global-stem-2026
+    confidence: 1.0
+    needs_review: false
+  criteria:
+  - id: min-gpa
+    kind: MIN_GPA
+    hard: true
+    source_quote: A minimum cumulative GPA of 3.0 on a 4.0 scale is required.
+    source_url: https://example.org/scholarships/global-stem-2026
+    confidence: 1.0
+    needs_review: false
+    minimum: 3.0
+    scale: '4.0'
+    applies_to: last_degree
+  - id: nationality-check
+    kind: NATIONALITY
+    hard: true
+    source_quote: Open to citizens of eligible partner countries including Pakistan.
+    source_url: https://example.org/scholarships/global-stem-2026
+    confidence: 1.0
+    needs_review: false
+    allowed:
+    - Pakistan
+    - Pakistani
+    excluded: []
+  - id: field-check
+    kind: FIELD
+    hard: true
+    source_quote: Eligible fields of study include Computer Science, Data Science,
+      and STEM.
+    source_url: https://example.org/scholarships/global-stem-2026
+    confidence: 1.0
+    needs_review: false
+    allowed:
+    - computer science
+    - data science
+    - STEM
+  - id: ielts-min
+    kind: LANGUAGE_MIN
+    hard: true
+    source_quote: Applicants must present an overall IELTS score of at least 6.5.
+    source_url: https://example.org/scholarships/global-stem-2026
+    confidence: 1.0
+    needs_review: false
+    test: IELTS
+    minimum: 6.5
+    min_by_test: {}
+    min_section: null
+    validity_years: null
+    waiver_text: null
+- id: hec-aisb-bangladesh-2026
   name: Allama Muhammad Iqbal Scholarships (Pak-Bangladesh Knowledge Corridor)
   owner: Higher Education Commission Pakistan
   source_url: https://www.hec.gov.pk/english/scholarshipsgrants/PBKC/Pages/AISB.aspx
@@ -256,7 +329,7 @@
   - name: Proof of existing contacts to the coordinator of the doctoral programme
       - for structured doctoral study programmes
     source_quote: Proof of existing contacts to the coordinator of the doctoral programme
-      (to be uploaded under â€˜acceptance of host institutionâ€™ in the DAAD portal).
+      (to be uploaded under ‘acceptance of host institution’ in the DAAD portal).
     source_url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57135739
     confidence: 0.95
     needs_review: false
@@ -271,7 +344,7 @@
       and ethical aspects of the research project
     source_quote: Declaration from the scientific supervisor in Germany on safety-relevant
       and ethical aspects of the research project. Please upload the document in the
-      portal under â€˜Scientific ethics/research safetyâ€˜.
+      portal under ‘Scientific ethics/research safety‘.
     source_url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57135739
     confidence: 0.95
     needs_review: false
@@ -479,7 +552,7 @@
   - id: c18
     kind: FREE_TEXT
     hard: false
-    source_quote: â€žCountryâ€œ is the country in which you are living and from which
+    source_quote: „Country“ is the country in which you are living and from which
       you are applying. If you come from another country, please contact us to find
       out whether you are eligible for the programme of your choice.
     source_url: https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57135739
